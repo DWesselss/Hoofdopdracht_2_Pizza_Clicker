@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pizza Clicker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="app">
+    <h1 id="title">0 pizza!</h1>
+
+    <div class="pizza" aria-hidden="true">🍕</div>
+
+    <p id="message">Klik op de knop voor pizza.</p>
+
+    <button id="addBtn">Give it to me!</button>
+
+    <button id="resetBtn" class="secondary">Reset</button>
+  </main>
+
+  <div id="overlay" class="overlay" style="display:none;">
+    <div class="panel">
+      <h2>YOU WON!</h2>
+      <p>Je hebt 10 pizza’s (of meer)!</p>
+      <button id="againBtn">Play again!</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
